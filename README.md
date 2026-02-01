@@ -1,11 +1,27 @@
-What is “Hacker Statistics”?
+This repository contains a complete Python implementation of the Hacker Statistics case study, based on Monte Carlo simulations and random walks. The project demonstrates how probability and statistics can be applied using random number generation, loops, NumPy, and Matplotlib to estimate the odds of reaching a target position in a game-like scenario.
 
-It’s a probability + simulation problem where you:
+The simulation models dice-based movements, enforces boundary conditions, visualizes individual and multiple random walks, and analyzes the distribution of final positions to calculate winning probabilities.
 
-Simulate a random walk
+This project is ideal for beginners in data science, Python learners, and anyone looking to understand simulation-based probability modeling through practical examples.
 
-Use dice rolls
+🧠 Key Concepts Used
 
-Run many simulations
+Random number generation
 
-Use statistics to calculate the odds of winning
+Dice roll simulation
+
+Random walk modeling
+
+Monte Carlo simulation
+
+Probability estimation
+
+Data visualization with Matplotlib
+
+🛠 Tech Stack
+
+Python
+
+NumPy
+
+Matplotlib
